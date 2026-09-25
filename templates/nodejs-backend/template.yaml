@@ -34,8 +34,7 @@ spec:
       name: Create GitHub Repository
       action: publish:github
       input:
-        allowedHosts: ['github.com']
-        repoUrl: github.com?owner=your-org&repo=${{ parameters.name }}
+        repoUrl: github.com?owner=theckang-organization&repo=${{ parameters.name }}
         defaultBranch: main
         sourcePath: ./source
 
